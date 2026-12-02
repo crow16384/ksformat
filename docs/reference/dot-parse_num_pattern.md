@@ -1,7 +1,7 @@
 # Parse Numeric Format Pattern
 
 Supports one printf-style numeric specifier with optional literal
-prefix/suffix, for example ",
+prefix/suffix, for example ",%.2f", "\$%,.2f", or "%.1f%%".
 
 ## Usage
 

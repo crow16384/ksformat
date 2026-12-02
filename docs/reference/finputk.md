@@ -2,8 +2,9 @@
 
 Convenience wrapper around an INVALUE lookup that pastes multiple
 vectors together into a composite label before reverse lookup. Mirrors
-\[fputk()\] on the invalue side, for INVALUE formats built with
-composite labels such as \`fmap(paste(col1, col2, sep = "\|"), codes)\`.
+[`fputk()`](https://crow16384.github.io/ksformat/reference/fputk.md) on
+the invalue side, for INVALUE formats built with composite labels such
+as `fmap(paste(col1, col2, sep = "|"), codes)`.
 
 ## Usage
 
@@ -16,7 +17,8 @@ finputk(..., invalue_name, sep = "|", na_as_string = FALSE)
 - ...:
 
   Vectors to paste together into a composite label. All vectors are
-  recycled to a common length by \[paste()\].
+  recycled to a common length by
+  [`paste()`](https://rdrr.io/r/base/paste.html).
 
 - invalue_name:
 
@@ -24,29 +26,33 @@ finputk(..., invalue_name, sep = "|", na_as_string = FALSE)
 
 - sep:
 
-  Separator inserted between the pasted components (default \`"\|"\`).
+  Separator inserted between the pasted components (default `"|"`).
 
 - na_as_string:
 
-  If \`FALSE\` (default), an \`NA\` in any component propagates to the
-  composite label (restored to \`NA_character\_\` after the \[paste()\]
-  step) so the invalue's \`missing_value\` applies. If \`TRUE\`, the
-  literal string \`"NA"\` produced by \[paste()\] is kept, which is
+  If `FALSE` (default), an `NA` in any component propagates to the
+  composite label (restored to `NA_character_` after the
+  [`paste()`](https://rdrr.io/r/base/paste.html) step) so the invalue's
+  `missing_value` applies. If `TRUE`, the literal string `"NA"` produced
+  by [`paste()`](https://rdrr.io/r/base/paste.html) is kept, which is
   useful when the invalue was built with composite labels via
-  \`fmap(paste(..., sep = "\|"), values)\`.
+  `fmap(paste(..., sep = "|"), values)`.
 
 ## Value
 
-A vector whose type depends on the invalue's \`target_type\`.
+A vector whose type depends on the invalue's `target_type`.
 
 ## Details
 
-The output type is determined by the stored invalue's \`target_type\`
+The output type is determined by the stored invalue's `target_type`
 (numeric / integer → numeric, character → character, logical → logical).
 
 ## See also
 
-\[finput()\], \[finputn()\], \[finputc()\], \[fputk()\]
+[`finput()`](https://crow16384.github.io/ksformat/reference/finput.md),
+[`finputn()`](https://crow16384.github.io/ksformat/reference/finputn.md),
+[`finputc()`](https://crow16384.github.io/ksformat/reference/finputc.md),
+[`fputk()`](https://crow16384.github.io/ksformat/reference/fputk.md)
 
 ## Examples
 

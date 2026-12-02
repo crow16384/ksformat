@@ -13,7 +13,7 @@ All parsed formats are automatically stored in the global format library."><meta
 
     <a class="navbar-brand me-2" href="../index.html">ksformat</a>
 
-    <small class="nav-text text-muted me-auto" data-bs-toggle="tooltip" data-bs-placement="bottom" title="Released version">0.8.7</small>
+    <small class="nav-text text-muted me-auto" data-bs-toggle="tooltip" data-bs-placement="bottom" title="Released version">0.8.8</small>
 
 
     <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbar" aria-controls="navbar" aria-expanded="false" aria-label="Toggle navigation">
@@ -82,8 +82,8 @@ printed to the console.  Default is <code>FALSE</code> to suppress output
     <div class="section level2">
     <h2 id="value">Value<a class="anchor" aria-label="anchor" href="#value"></a></h2>
     <p>A named list of <code>ks_format</code> and/or <code>ks_invalue</code> objects.
-  Names correspond to the format names defined in the text.
-  All formats are automatically registered in the global format library.</p>
+Names correspond to the format names defined in the text.
+All formats are automatically registered in the global format library.</p>
     </div>
     <div class="section level2">
     <h2 id="details">Details<a class="anchor" aria-label="anchor" href="#details"></a></h2>
@@ -109,9 +109,9 @@ INVALUE name
 
 <p><strong>Syntax rules:</strong></p><ul><li><p>Blocks start with <code>VALUE</code> or <code>INVALUE</code> keyword and end with <code>;</code></p></li>
 <li><p>The type in parentheses is optional; defaults to <code>"auto"</code> for VALUE,
-        <code>"numeric"</code> for INVALUE
-  \item Use <code>pattern = "..."</code> for date/time/datetime display patterns
-        and <code>pattern: "..."</code> in the block header for numeric display patterns</p></li>
+<code>"numeric"</code> for INVALUE
+\item Use <code>pattern = "..."</code> for date/time/datetime display patterns
+and <code>pattern: "..."</code> in the block header for numeric display patterns</p></li>
 <li><p>Values can be quoted or unquoted</p></li>
 <li><p>Ranges use interval notation with explicit bounds</p></li>
 <li><p>Legacy range syntax <code>low - high</code> is also supported</p></li>
@@ -120,9 +120,9 @@ INVALUE name
 <li><p>Lines starting with <code>/*</code>, <code>*</code>, <code>//</code>, or <code>#</code> are comments</p></li>
 </ul><p><strong>Block options:</strong></p>
 <p>Comma-separated options can be placed inside the parentheses after the type:</p><ul><li><p><code>nocase</code> — enables case-insensitive key matching (equivalent to
-        <code>ignore_case = TRUE</code> in <code><a href="fnew.html">fnew</a></code>).</p></li>
+<code>ignore_case = TRUE</code> in <code><a href="fnew.html">fnew</a></code>).</p></li>
 <li><p><code>multilabel</code> — allows overlapping ranges where a single value
-        matches multiple labels (used with <code><a href="fput_all.html">fput_all</a></code>).</p></li>
+matches multiple labels (used with <code><a href="fput_all.html">fput_all</a></code>).</p></li>
 </ul><p>Options can be combined: <code>VALUE name (character, nocase, multilabel)</code>.</p>
     </div>
 

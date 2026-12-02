@@ -99,15 +99,15 @@ fputn(r_days, "DATE9.")
 # Multiple SAS date formats applied directly
 today <- Sys.Date()
 fputn(today, "DATE9.")
-#> [1] "16NOV2026"
+#> [1] "02DEC2026"
 fputn(today, "MMDDYY10.")
-#> [1] "11/16/2026"
+#> [1] "12/02/2026"
 fputn(today, "YYMMDD10.")
-#> [1] "2026-11-16"
+#> [1] "2026-12-02"
 fputn(today, "MONYY7.")
-#> [1] "NOV2026"
+#> [1] "DEC2026"
 fputn(today, "WORDDATE.")
-#> [1] "November 16, 2026"
+#> [1] "December 02, 2026"
 fputn(today, "QTR.")
 #> [1] "4"
 
@@ -120,11 +120,11 @@ fputn(c(0, 3600, 45000), "HHMM.")
 # Datetime formatting
 now <- Sys.time()
 fputn(now, "DATETIME20.")
-#> [1] "16NOV2026:22:01:41"
+#> [1] "02DEC2026:11:48:08"
 fputn(now, "DTDATE.")
-#> [1] "16NOV2026"
+#> [1] "02DEC2026"
 fputn(now, "DTYYMMDD.")
-#> [1] "2026-11-16"
+#> [1] "2026-12-02"
 fclear()
 #> All formats cleared from library.
 ```

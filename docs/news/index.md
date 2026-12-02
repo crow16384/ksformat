@@ -1,6 +1,21 @@
 # Changelog
 
+## ksformat 0.8.8
+
+### Documentation build fix
+
+- Roxygen markdown is now enabled (`Roxygen: list(markdown = TRUE)`).
+  Several topics were authored with markdown syntax (inline code,
+  `[fn()]` cross-links, bold headings) that, without the flag, reached
+  the generated Rd files as literal characters and showed up raw in
+  [`?help`](https://rdrr.io/r/utils/help.html) pages and on the pkgdown
+  site. All Rd files were regenerated: code spans render as typewriter
+  text, links resolve, and intended emphasis displays correctly. No
+  behavior, API, or examples changed.
+
 ## ksformat 0.8.7
+
+CRAN release: 2026-11-30
 
 Documentation-only release; no behavior changes.
 

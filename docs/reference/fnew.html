@@ -15,7 +15,7 @@ is provided."><meta property="og:image" content="https://crow16384.github.io/ksf
 
     <a class="navbar-brand me-2" href="../index.html">ksformat</a>
 
-    <small class="nav-text text-muted me-auto" data-bs-toggle="tooltip" data-bs-placement="bottom" title="Released version">0.8.7</small>
+    <small class="nav-text text-muted me-auto" data-bs-toggle="tooltip" data-bs-placement="bottom" title="Released version">0.8.8</small>
 
 
     <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbar" aria-controls="navbar" aria-expanded="false" aria-label="Toggle navigation">
@@ -79,29 +79,29 @@ is provided.</p>
 
 <dl><dt id="arg--">...<a class="anchor" aria-label="anchor" href="#arg--"></a></dt>
 <dd><p>Named arguments defining value-label mappings, or one or more
-  named vectors/lists using the R convention <code>c(Label = "Code")</code>.
-  Can be:</p><ul><li><p>Discrete values: <code>"M" = "Male", "F" = "Female"</code></p></li>
+named vectors/lists using the R convention <code>c(Label = "Code")</code>.
+Can be:</p><ul><li><p>Discrete values: <code>"M" = "Male", "F" = "Female"</code></p></li>
 <li><p>Named vector: <code>c(Male = "M", Female = "F")</code></p></li>
 <li><p>Named list: <code>list(Male = "M", Female = "F")</code></p></li>
 <li><p>Numeric pattern string: one unnamed <code>%f</code>-style pattern
-      such as <code>"%,.2f"</code>, <code>"$%,.2f"</code>, or
-      <code>"%.1f%%"</code> (for <code>type = "numeric"</code>)</p></li>
+such as <code>"%,.2f"</code>, <code>"$%,.2f"</code>, or
+<code>"%.1f%%"</code> (for <code>type = "numeric"</code>)</p></li>
 <li><p><code><a href="fmap.html">fmap</a></code> vector: <code>fmap(keys, values)</code> for
-      data-driven formats (no reversal)</p></li>
+data-driven formats (no reversal)</p></li>
 <li><p>Special values: <code>.missing = "Missing"</code>, <code>.other = "Other"</code></p></li>
 </ul><p>Named vectors use the R idiom where names are labels and values are codes,
-  which is the reverse of the <code>...</code> argument convention.</p>
+which is the reverse of the <code>...</code> argument convention.</p>
 <p><strong>Named-vector reversal:</strong> For character and numeric formats, named
-  vectors are automatically reversed so that <code>c(Male = "M")</code> becomes
-  the mapping <code>"M" -&gt; "Male"</code> (following the <code><a href="https://rdrr.io/r/base/factor.html" class="external-link">factor()</a></code> convention).
-  For value types (<code>"Date"</code>, <code>"POSIXct"</code>, <code>"logical"</code>), no
-  reversal occurs — the named vector is used as-is with names as input keys
-  and values as output objects, because non-character objects cannot serve
-  as vector names.</p>
+vectors are automatically reversed so that <code>c(Male = "M")</code> becomes
+the mapping <code>"M" -&gt; "Male"</code> (following the <code><a href="https://rdrr.io/r/base/factor.html" class="external-link">factor()</a></code> convention).
+For value types (<code>"Date"</code>, <code>"POSIXct"</code>, <code>"logical"</code>), no
+reversal occurs — the named vector is used as-is with names as input keys
+and values as output objects, because non-character objects cannot serve
+as vector names.</p>
 <p><strong>Data-driven formats:</strong> For formats built programmatically from
-  data, wrap your data in <code><a href="fmap.html">fmap</a>(keys, values)</code> to suppress
-  automatic reversal for all types. See
-  <code><a href="../articles/usage_examples.html">vignette("usage_examples")</a></code> Example 21 for a detailed walkthrough.</p></dd>
+data, wrap your data in <code><a href="fmap.html">fmap</a>(keys, values)</code> to suppress
+automatic reversal for all types. See
+<code><a href="../articles/usage_examples.html">vignette("usage_examples")</a></code> Example 21 for a detailed walkthrough.</p></dd>
 
 
 <dt id="arg-name">name<a class="anchor" aria-label="anchor" href="#arg-name"></a></dt>
@@ -167,7 +167,7 @@ otherwise returns it invisibly. Default <code>FALSE</code>.</p></dd>
     <div class="section level2">
     <h2 id="value">Value<a class="anchor" aria-label="anchor" href="#value"></a></h2>
     <p>An object of class <code>"ks_format"</code> containing the format definition.
-  The object is also stored in the format library if <code>name</code> is given.</p>
+The object is also stored in the format library if <code>name</code> is given.</p>
     </div>
     <div class="section level2">
     <h2 id="details">Details<a class="anchor" aria-label="anchor" href="#details"></a></h2>
@@ -178,13 +178,13 @@ otherwise returns it invisibly. Default <code>FALSE</code>.</p></dd>
 <code>fnew(c(Male = "M"))</code>), the direction of the name-to-value mapping
 depends on the output <code>type</code>:</p>
 <ul><li><p>For <strong>character / numeric</strong> types, names are <em>labels</em> and
-    values are <em>codes</em>. The pairs are reversed internally so that the
-    format maps <code>code -&gt; label</code>. This follows the standard R idiom used
-    by <code><a href="https://rdrr.io/r/base/factor.html" class="external-link">factor()</a></code>, where <code>c(Label = "Code")</code>.</p></li>
+values are <em>codes</em>. The pairs are reversed internally so that the
+format maps <code>code -&gt; label</code>. This follows the standard R idiom used
+by <code><a href="https://rdrr.io/r/base/factor.html" class="external-link">factor()</a></code>, where <code>c(Label = "Code")</code>.</p></li>
 <li><p>For <strong>value types</strong> (<code>Date</code>, <code>POSIXct</code>,
-    <code>logical</code>), names are <em>input keys</em> and values are the native R
-    objects returned by the format. No reversal is applied, because
-    non-character objects cannot be used as vector names.</p></li>
+<code>logical</code>), names are <em>input keys</em> and values are the native R
+objects returned by the format. No reversal is applied, because
+non-character objects cannot be used as vector names.</p></li>
 </ul><p>This means the <em>same data</em> may need to be arranged differently
 depending on the target type. To avoid this inconsistency for data-driven
 formats, use <code><a href="fmap.html">fmap</a>(keys, values)</code> which works identically

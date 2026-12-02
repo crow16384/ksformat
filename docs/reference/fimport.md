@@ -83,7 +83,7 @@ imported <- fimport(csv_file)
 #> Warning: Skipped incompatible entry in format "SMISSING":
 #> ✖ SAS special missing value '.B' (HLO='S') has no R equivalent.
 #> ✔ Imported 4 formats and 1 invalue from
-#>   /private/var/folders/rn/3s0h46m118j426j_fmjr1z8m0000gn/T/RtmplpEBcP/temp_libpathba0852d904b3/ksformat/extdata/test_cntlout.csv.
+#>   /private/var/folders/rn/3s0h46m118j426j_fmjr1z8m0000gn/T/Rtmpdd8YTn/temp_libpathb1f98c069af/ksformat/extdata/test_cntlout.csv.
 flist()
 #> [1] "AGEGRP"   "BMICAT"   "GENDER"   "RACEIN"   "SMISSING"
 fprint()

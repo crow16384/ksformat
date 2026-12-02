@@ -10,7 +10,7 @@ fputk(..., format, sep = "|", keep_na = FALSE, na_as_string = FALSE)
 \item{...}{Vectors to paste together into a composite key.
 All vectors are recycled to a common length by \code{\link[=paste]{paste()}}.}
 
-\item{format}{A \link{ks_format} object or a registered format name (character
+\item{format}{A \code{ks_format} object or a registered format name (character
 string).}
 
 \item{sep}{Separator inserted between the pasted components

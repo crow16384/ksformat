@@ -1064,7 +1064,7 @@ fput_df <- function(data, ..., suffix = "_fmt", replace = FALSE) {
 #'
 #' @param ... Vectors to paste together into a composite key.
 #'   All vectors are recycled to a common length by [paste()].
-#' @param format A [ks_format] object or a registered format name (character
+#' @param format A `ks_format` object or a registered format name (character
 #'   string).
 #' @param sep Separator inserted between the pasted components
 #'   (default `"|"`).

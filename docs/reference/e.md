@@ -42,7 +42,7 @@ fmt <- fnew(
   name = "demo_eval"
 )
 fput(c("timestamp", "static"), fmt)
-#> [1] "2026-11-16" "Hello"     
+#> [1] "2026-12-02" "Hello"     
 fclear()
 #> All formats cleared from library.
 ```

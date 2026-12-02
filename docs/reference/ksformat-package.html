@@ -15,7 +15,7 @@ formatting, and proper handling of missing values (NA, NULL, NaN)."><meta proper
 
     <a class="navbar-brand me-2" href="../index.html">ksformat</a>
 
-    <small class="nav-text text-muted me-auto" data-bs-toggle="tooltip" data-bs-placement="bottom" title="Released version">0.8.7</small>
+    <small class="nav-text text-muted me-auto" data-bs-toggle="tooltip" data-bs-placement="bottom" title="Released version">0.8.8</small>
 
 
     <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbar" aria-controls="navbar" aria-expanded="false" aria-label="Toggle navigation">
@@ -64,7 +64,7 @@ formatting, and proper handling of missing values (NA, NULL, NaN).</p>
 <li><p><code><a href="finput.html">finput</a></code> — create reverse mappings (label-to-value invalues)</p></li>
 <li><p><code><a href="fnew_bid.html">fnew_bid</a></code> — create both format and invalue simultaneously</p></li>
 <li><p><code><a href="fnew_date.html">fnew_date</a></code> — create date/time/datetime formats ('SAS'-style or
-    custom <code>strftime</code> patterns)</p></li>
+custom <code>strftime</code> patterns)</p></li>
 <li><p><code><a href="fparse.html">fparse</a></code> — parse 'SAS'-like format definitions from text or file</p></li>
 <li><p><code><a href="fimport.html">fimport</a></code> — import formats from a 'SAS' CNTLOUT CSV file</p></li>
 <li><p><code><a href="e.html">e</a></code> — mark a label for expression evaluation at apply-time</p></li>
@@ -83,18 +83,18 @@ formatting, and proper handling of missing values (NA, NULL, NaN).</p>
 </ul><p><strong>Utilities:</strong></p><ul><li><p><code><a href="is_missing.html">is_missing</a></code> — check for NA, NaN, and empty strings</p></li>
 <li><p><code><a href="range_spec.html">range_spec</a></code> — create a range specification object</p></li>
 </ul><p><strong>Key features:</strong></p><ul><li><p><em>Discrete and range-based</em> numeric formatting with configurable
-    inclusive/exclusive bounds</p></li>
+inclusive/exclusive bounds</p></li>
 <li><p><em>Multilabel</em> formats — a value can match multiple labels
-    (<code>multilabel = TRUE</code> in <code><a href="fnew.html">fnew</a></code>, retrieved with
-    <code><a href="fput_all.html">fput_all</a></code>)</p></li>
+(<code>multilabel = TRUE</code> in <code><a href="fnew.html">fnew</a></code>, retrieved with
+<code><a href="fput_all.html">fput_all</a></code>)</p></li>
 <li><p><em>Case-insensitive matching</em> (<code>ignore_case = TRUE</code> in
-    <code><a href="fnew.html">fnew</a></code>)</p></li>
+<code><a href="fnew.html">fnew</a></code>)</p></li>
 <li><p><em>Expression labels</em> — labels containing <code>.x1</code>, <code>.x2</code>,
-    etc. are evaluated at apply-time; see also <code><a href="e.html">e</a></code></p></li>
+etc. are evaluated at apply-time; see also <code><a href="e.html">e</a></code></p></li>
 <li><p><em>Date/time/datetime</em> formatting with built-in 'SAS' format
-    names (auto-resolved) or custom <code>strftime</code> patterns</p></li>
+names (auto-resolved) or custom <code>strftime</code> patterns</p></li>
 <li><p><em>Global format library</em> with auto-registration and
-    case-insensitive name lookup</p></li>
+case-insensitive name lookup</p></li>
 <li><p><em>CNTLOUT import</em> — read format catalogues exported from 'SAS'</p></li>
 </ul><p>Cheat sheet: run <code><a href="ksformat_cheatsheet.html">ksformat_cheatsheet()</a></code> to open the HTML
 version in your browser, or see the files in
@@ -166,7 +166,7 @@ version in your browser, or see the files in
 <span class="r-in"><span></span></span>
 <span class="r-in"><span><span class="co"># Date format (SAS-style, auto-resolved)</span></span></span>
 <span class="r-in"><span><span class="fu"><a href="fputn.html">fputn</a></span><span class="op">(</span><span class="fu"><a href="https://rdrr.io/r/base/Sys.time.html" class="external-link">Sys.Date</a></span><span class="op">(</span><span class="op">)</span>, <span class="st">"DATE9."</span><span class="op">)</span></span></span>
-<span class="r-out co"><span class="r-pr">#&gt;</span> [1] "16NOV2026"</span>
+<span class="r-out co"><span class="r-pr">#&gt;</span> [1] "02DEC2026"</span>
 <span class="r-in"><span></span></span>
 <span class="r-in"><span><span class="co"># Export and library management</span></span></span>
 <span class="r-in"><span><span class="fu"><a href="https://rdrr.io/r/base/cat.html" class="external-link">cat</a></span><span class="op">(</span><span class="fu"><a href="fexport.html">fexport</a></span><span class="op">(</span>sex <span class="op">=</span> <span class="fu"><a href="format_get.html">format_get</a></span><span class="op">(</span><span class="st">"sex"</span><span class="op">)</span><span class="op">)</span><span class="op">)</span></span></span>

@@ -1,9 +1,10 @@
 # Apply Format Using a Composite Key
 
-Convenience wrapper around \[fput()\] that pastes multiple vectors
-together into a composite key before lookup. Useful when a format is
-keyed on the combination of several columns (e.g.,
-\`USUBJID\|VISITNUM\`).
+Convenience wrapper around
+[`fput()`](https://crow16384.github.io/ksformat/reference/fput.md) that
+pastes multiple vectors together into a composite key before lookup.
+Useful when a format is keyed on the combination of several columns
+(e.g., `USUBJID|VISITNUM`).
 
 ## Usage
 
@@ -16,31 +17,35 @@ fputk(..., format, sep = "|", keep_na = FALSE, na_as_string = FALSE)
 - ...:
 
   Vectors to paste together into a composite key. All vectors are
-  recycled to a common length by \[paste()\].
+  recycled to a common length by
+  [`paste()`](https://rdrr.io/r/base/paste.html).
 
 - format:
 
-  A \[ks_format\] object or a registered format name (character string).
+  A `ks_format` object or a registered format name (character string).
 
 - sep:
 
-  Separator inserted between the pasted components (default \`"\|"\`).
+  Separator inserted between the pasted components (default `"|"`).
 
 - keep_na:
 
-  If \`TRUE\`, \`NA\` inputs remain \`NA\` in the output instead of
-  being mapped via \`.missing\`. Passed through to \[fput()\].
+  If `TRUE`, `NA` inputs remain `NA` in the output instead of being
+  mapped via `.missing`. Passed through to
+  [`fput()`](https://crow16384.github.io/ksformat/reference/fput.md).
 
 - na_as_string:
 
-  If \`FALSE\` (default), an \`NA\` in any component propagates to the
-  composite key (restored to \`NA_character\_\` after the \[paste()\]
-  step) so that \[fput()\] can apply \`.missing\` handling. If \`TRUE\`,
-  the literal string \`"NA"\` produced by \[paste()\] is kept, which is
-  useful when the format was built with composite keys via
-  \`fmap(paste(..., sep = "\|"), values)\` — because \[paste()\]
-  converts \`NA\` to \`"NA"\` on both sides, the round-trip lookup then
-  matches.
+  If `FALSE` (default), an `NA` in any component propagates to the
+  composite key (restored to `NA_character_` after the
+  [`paste()`](https://rdrr.io/r/base/paste.html) step) so that
+  [`fput()`](https://crow16384.github.io/ksformat/reference/fput.md) can
+  apply `.missing` handling. If `TRUE`, the literal string `"NA"`
+  produced by [`paste()`](https://rdrr.io/r/base/paste.html) is kept,
+  which is useful when the format was built with composite keys via
+  `fmap(paste(..., sep = "|"), values)` — because
+  [`paste()`](https://rdrr.io/r/base/paste.html) converts `NA` to `"NA"`
+  on both sides, the round-trip lookup then matches.
 
 ## Value
 
@@ -49,7 +54,10 @@ A character vector of formatted labels, the same length as the
 
 ## See also
 
-\[fput()\], \[fputn()\], \[fputc()\], \[finputk()\]
+[`fput()`](https://crow16384.github.io/ksformat/reference/fput.md),
+[`fputn()`](https://crow16384.github.io/ksformat/reference/fputn.md),
+[`fputc()`](https://crow16384.github.io/ksformat/reference/fputc.md),
+[`finputk()`](https://crow16384.github.io/ksformat/reference/finputk.md)
 
 ## Examples
 

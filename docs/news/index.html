@@ -9,7 +9,7 @@
 
     <a class="navbar-brand me-2" href="../index.html">ksformat</a>
 
-    <small class="nav-text text-muted me-auto" data-bs-toggle="tooltip" data-bs-placement="bottom" title="Released version">0.8.7</small>
+    <small class="nav-text text-muted me-auto" data-bs-toggle="tooltip" data-bs-placement="bottom" title="Released version">0.8.8</small>
 
 
     <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbar" aria-controls="navbar" aria-expanded="false" aria-label="Toggle navigation">
@@ -44,7 +44,14 @@
     </div>
 
     <div class="section level2">
-<h2 class="pkg-version" data-toc-text="0.8.7" id="ksformat-087">ksformat 0.8.7<a class="anchor" aria-label="anchor" href="#ksformat-087"></a></h2>
+<h2 class="pkg-version" data-toc-text="0.8.8" id="ksformat-088">ksformat 0.8.8<a class="anchor" aria-label="anchor" href="#ksformat-088"></a></h2>
+<div class="section level3">
+<h3 id="documentation-build-fix-0-8-8">Documentation build fix<a class="anchor" aria-label="anchor" href="#documentation-build-fix-0-8-8"></a></h3>
+<ul><li>Roxygen markdown is now enabled (<code>Roxygen: list(markdown = TRUE)</code>). Several topics were authored with markdown syntax (inline code, <code>[fn()]</code> cross-links, bold headings) that, without the flag, reached the generated Rd files as literal characters and showed up raw in <code><a href="https://rdrr.io/r/utils/help.html" class="external-link">?help</a></code> pages and on the pkgdown site. All Rd files were regenerated: code spans render as typewriter text, links resolve, and intended emphasis displays correctly. No behavior, API, or examples changed.</li>
+</ul></div>
+</div>
+    <div class="section level2">
+<h2 class="pkg-version" data-toc-text="0.8.7" id="ksformat-087">ksformat 0.8.7<a class="anchor" aria-label="anchor" href="#ksformat-087"></a></h2><p class="text-muted">CRAN release: 2026-11-30</p>
 <p>Documentation-only release; no behavior changes.</p>
 <ul><li>The article <strong>“Non-standard Applications of <code>ksformat</code> for Clinical Trials and Other Tasks”</strong> now executes all example chunks at build time and displays their results (it previously shipped with chunk execution disabled, so examples appeared as code-only listings). All examples run cleanly and deterministically against the package itself, which also turns every future build into a live validation of the vignette code.</li>
 </ul></div>

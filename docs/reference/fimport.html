@@ -15,7 +15,7 @@ ks_invalue objects."><meta property="og:image" content="https://crow16384.github
 
     <a class="navbar-brand me-2" href="../index.html">ksformat</a>
 
-    <small class="nav-text text-muted me-auto" data-bs-toggle="tooltip" data-bs-placement="bottom" title="Released version">0.8.7</small>
+    <small class="nav-text text-muted me-auto" data-bs-toggle="tooltip" data-bs-placement="bottom" title="Released version">0.8.8</small>
 
 
     <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbar" aria-controls="navbar" aria-expanded="false" aria-label="Toggle navigation">
@@ -83,7 +83,7 @@ with the same name are overwritten.</p></dd>
     <div class="section level2">
     <h2 id="value">Value<a class="anchor" aria-label="anchor" href="#value"></a></h2>
     <p>A named list of <code>ks_format</code> and <code>ks_invalue</code> objects that
-  were successfully imported. Returned invisibly.</p>
+were successfully imported. Returned invisibly.</p>
     </div>
     <div class="section level2">
     <h2 id="details">Details<a class="anchor" aria-label="anchor" href="#details"></a></h2>
@@ -92,19 +92,19 @@ columns: <code>FMTNAME</code>, <code>START</code>, <code>END</code>, <code>LABEL
 <code>TYPE</code>, <code>HLO</code>, <code>SEXCL</code>, <code>EEXCL</code>.</p>
 <p><strong>Supported SAS format types:</strong></p><dl><dt><code>N</code></dt>
 <dd><p>Numeric VALUE format \(\to\) <code>ks_format</code> with
-    <code>type = "numeric"</code></p></dd>
+<code>type = "numeric"</code></p></dd>
 
-  <dt><code>C</code></dt>
+<dt><code>C</code></dt>
 <dd><p>Character VALUE format \(\to\) <code>ks_format</code> with
-    <code>type = "character"</code></p></dd>
+<code>type = "character"</code></p></dd>
 
-  <dt><code>I</code></dt>
+<dt><code>I</code></dt>
 <dd><p>Numeric INVALUE (informat) \(\to\) <code>ks_invalue</code>
-    with <code>target_type = "numeric"</code></p></dd>
+with <code>target_type = "numeric"</code></p></dd>
 
-  <dt><code>J</code></dt>
+<dt><code>J</code></dt>
 <dd><p>Character INVALUE (informat) \(\to\) <code>ks_invalue</code>
-    with <code>target_type = "character"</code></p></dd>
+with <code>target_type = "character"</code></p></dd>
 
 
 </dl><p><strong>Incompatible types (logged with a warning):</strong></p><dl><dt><code>P</code></dt>
@@ -131,7 +131,7 @@ because R has no equivalent concept.</p>
 <span class="r-wrn co"><span class="r-pr">#&gt;</span> <span class="warning">Warning: </span>Skipped incompatible entry in format <span style="color: #0000BB;">"SMISSING"</span>:</span>
 <span class="r-wrn co"><span class="r-pr">#&gt;</span> <span style="color: #BB0000;">✖</span> SAS special missing value '.B' (HLO='S') has no R equivalent.</span>
 <span class="r-msg co"><span class="r-pr">#&gt;</span> <span style="color: #00BB00;">✔</span> Imported 4 formats and 1 invalue from</span>
-<span class="r-msg co"><span class="r-pr">#&gt;</span>   <span style="color: #0000BB;">/private/var/folders/rn/3s0h46m118j426j_fmjr1z8m0000gn/T/RtmplpEBcP/temp_libpathba0852d904b3/ksformat/extdata/test_cntlout.csv</span>.</span>
+<span class="r-msg co"><span class="r-pr">#&gt;</span>   <span style="color: #0000BB;">/private/var/folders/rn/3s0h46m118j426j_fmjr1z8m0000gn/T/Rtmpdd8YTn/temp_libpathb1f98c069af/ksformat/extdata/test_cntlout.csv</span>.</span>
 <span class="r-in"><span><span class="fu"><a href="flist.html">flist</a></span><span class="op">(</span><span class="op">)</span></span></span>
 <span class="r-out co"><span class="r-pr">#&gt;</span> [1] "AGEGRP"   "BMICAT"   "GENDER"   "RACEIN"   "SMISSING"</span>
 <span class="r-in"><span><span class="fu"><a href="fprint.html">fprint</a></span><span class="op">(</span><span class="op">)</span></span></span>
