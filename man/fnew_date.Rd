@@ -31,17 +31,17 @@ registered in the global format library.
 \details{
 \strong{SAS format names} are resolved automatically:
 \itemize{
-  \item \strong{Date:} DATE9., DDMMYY10., MMDDYY10., YYMMDD10., MONYY7.,
-        YEAR4., WEEKDATE., WORDDATE., etc.
-  \item \strong{Time:} TIME8., TIME5., HHMM., HOUR., MMSS.
-  \item \strong{Datetime:} DATETIME20., DATETIME13., etc.
+\item \strong{Date:} DATE9., DDMMYY10., MMDDYY10., YYMMDD10., MONYY7.,
+YEAR4., WEEKDATE., WORDDATE., etc.
+\item \strong{Time:} TIME8., TIME5., HHMM., HOUR., MMSS.
+\item \strong{Datetime:} DATETIME20., DATETIME13., etc.
 }
 
 \strong{Numeric input} is converted using R epoch (\code{"1970-01-01"}):
 \itemize{
-  \item Dates: numeric values are interpreted as days since 1970-01-01
-  \item Datetimes: numeric values are interpreted as seconds since 1970-01-01
-  \item Times: always treated as seconds since midnight
+\item Dates: numeric values are interpreted as days since 1970-01-01
+\item Datetimes: numeric values are interpreted as seconds since 1970-01-01
+\item Times: always treated as seconds since midnight
 }
 }
 \examples{

@@ -12,9 +12,9 @@ registered in the global library.}
 }
 \value{
 A \code{data.frame} with columns \code{value} and \code{label}.
-  Rows are returned in the order entries appear in the format. If the
-  format has no mappings, an empty data frame with the same columns is
-  returned.
+Rows are returned in the order entries appear in the format. If the
+format has no mappings, an empty data frame with the same columns is
+returned.
 }
 \description{
 Returns the mappings of a \code{ks_format} object as a tidy two-column

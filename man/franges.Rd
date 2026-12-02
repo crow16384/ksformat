@@ -12,9 +12,9 @@ registered in the global library.}
 }
 \value{
 A \code{data.frame} with columns \code{low}, \code{high},
-  \code{inc_low}, \code{inc_high}, and \code{label}. Rows are returned in
-  the order ranges appear in the format. If the format has no range
-  entries, an empty data frame with the same columns is returned.
+\code{inc_low}, \code{inc_high}, and \code{label}. Rows are returned in
+the order ranges appear in the format. If the format has no range
+entries, an empty data frame with the same columns is returned.
 }
 \description{
 Returns the range-based mappings of a \code{ks_format} object as a tidy

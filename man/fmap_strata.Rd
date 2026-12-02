@@ -32,7 +32,7 @@ the \code{sep} subsequently passed to \code{\link{fputk}}.}
 }
 \value{
 A \code{ks_fmap} object with an attached \code{"strata_sep"}
-  attribute.
+attribute.
 }
 \description{
 Companion to \code{\link{fmap_ranges}} for the \code{stratified_range}

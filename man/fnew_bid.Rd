@@ -19,7 +19,7 @@ use case-insensitive matching (default: \code{FALSE}).}
 }
 \value{
 List with \code{format} (ks_format) and \code{invalue} (ks_invalue)
-  components.
+components.
 }
 \description{
 Creates both a format and its corresponding invalue for bidirectional conversion.

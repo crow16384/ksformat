@@ -19,8 +19,8 @@ printed to the console.  Default is \code{FALSE} to suppress output
 }
 \value{
 A named list of \code{ks_format} and/or \code{ks_invalue} objects.
-  Names correspond to the format names defined in the text.
-  All formats are automatically registered in the global format library.
+Names correspond to the format names defined in the text.
+All formats are automatically registered in the global format library.
 }
 \description{
 Reads format definitions written in a human-friendly 'SAS'-like syntax
@@ -53,27 +53,27 @@ INVALUE name
 
 \strong{Syntax rules:}
 \itemize{
-  \item Blocks start with \code{VALUE} or \code{INVALUE} keyword and end with \code{;}
-  \item The type in parentheses is optional; defaults to \code{"auto"} for VALUE,
-        \code{"numeric"} for INVALUE
-  \\item Use \code{pattern = "..."} for date/time/datetime display patterns
-        and \code{pattern: "..."} in the block header for numeric display patterns
-  \item Values can be quoted or unquoted
-  \item Ranges use interval notation with explicit bounds
-  \item Legacy range syntax \code{low - high} is also supported
-  \item Special range keywords: \code{LOW} (-Inf) and \code{HIGH} (Inf)
-  \item \code{.missing} and \code{.other} are special directives
-  \item Lines starting with \code{/*}, \code{*}, \code{//}, or \code{#} are comments
+\item Blocks start with \code{VALUE} or \code{INVALUE} keyword and end with \code{;}
+\item The type in parentheses is optional; defaults to \code{"auto"} for VALUE,
+\code{"numeric"} for INVALUE
+\\item Use \code{pattern = "..."} for date/time/datetime display patterns
+and \code{pattern: "..."} in the block header for numeric display patterns
+\item Values can be quoted or unquoted
+\item Ranges use interval notation with explicit bounds
+\item Legacy range syntax \code{low - high} is also supported
+\item Special range keywords: \code{LOW} (-Inf) and \code{HIGH} (Inf)
+\item \code{.missing} and \code{.other} are special directives
+\item Lines starting with \code{/*}, \code{*}, \code{//}, or \code{#} are comments
 }
 
 \strong{Block options:}
 
 Comma-separated options can be placed inside the parentheses after the type:
 \itemize{
-  \item \code{nocase} — enables case-insensitive key matching (equivalent to
-        \code{ignore_case = TRUE} in \code{\link{fnew}}).
-  \item \code{multilabel} — allows overlapping ranges where a single value
-        matches multiple labels (used with \code{\link{fput_all}}).
+\item \code{nocase} — enables case-insensitive key matching (equivalent to
+\code{ignore_case = TRUE} in \code{\link{fnew}}).
+\item \code{multilabel} — allows overlapping ranges where a single value
+matches multiple labels (used with \code{\link{fput_all}}).
 }
 Options can be combined: \code{VALUE name (character, nocase, multilabel)}.
 }

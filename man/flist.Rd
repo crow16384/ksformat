@@ -8,7 +8,7 @@ flist()
 }
 \value{
 A character vector of registered format names, sorted alphabetically.
-  Returns \code{character(0)} if the library is empty.
+Returns \code{character(0)} if the library is empty.
 }
 \description{
 Returns a character vector of all format and invalue names currently

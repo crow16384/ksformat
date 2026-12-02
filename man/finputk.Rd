@@ -8,31 +8,31 @@ finputk(..., invalue_name, sep = "|", na_as_string = FALSE)
 }
 \arguments{
 \item{...}{Vectors to paste together into a composite label.
-All vectors are recycled to a common length by [paste()].}
+All vectors are recycled to a common length by \code{\link[=paste]{paste()}}.}
 
 \item{invalue_name}{Character. Name of a registered INVALUE format.}
 
 \item{sep}{Separator inserted between the pasted components
-(default `"|"`).}
+(default \code{"|"}).}
 
-\item{na_as_string}{If `FALSE` (default), an `NA` in any component
-propagates to the composite label (restored to `NA_character_` after
-the [paste()] step) so the invalue's `missing_value` applies.
-If `TRUE`, the literal string `"NA"` produced by [paste()] is kept,
+\item{na_as_string}{If \code{FALSE} (default), an \code{NA} in any component
+propagates to the composite label (restored to \code{NA_character_} after
+the \code{\link[=paste]{paste()}} step) so the invalue's \code{missing_value} applies.
+If \code{TRUE}, the literal string \code{"NA"} produced by \code{\link[=paste]{paste()}} is kept,
 which is useful when the invalue was built with composite labels via
-`fmap(paste(..., sep = "|"), values)`.}
+\code{fmap(paste(..., sep = "|"), values)}.}
 }
 \value{
-A vector whose type depends on the invalue's `target_type`.
+A vector whose type depends on the invalue's \code{target_type}.
 }
 \description{
 Convenience wrapper around an INVALUE lookup that pastes multiple vectors
 together into a composite label before reverse lookup. Mirrors
-[fputk()] on the invalue side, for INVALUE formats built with composite
-labels such as `fmap(paste(col1, col2, sep = "|"), codes)`.
+\code{\link[=fputk]{fputk()}} on the invalue side, for INVALUE formats built with composite
+labels such as \code{fmap(paste(col1, col2, sep = "|"), codes)}.
 }
 \details{
-The output type is determined by the stored invalue's `target_type`
+The output type is determined by the stored invalue's \code{target_type}
 (numeric / integer → numeric, character → character, logical →
 logical).
 }
@@ -50,5 +50,5 @@ fclear()
 
 }
 \seealso{
-[finput()], [finputn()], [finputc()], [fputk()]
+\code{\link[=finput]{finput()}}, \code{\link[=finputn]{finputn()}}, \code{\link[=finputc]{finputc()}}, \code{\link[=fputk]{fputk()}}
 }

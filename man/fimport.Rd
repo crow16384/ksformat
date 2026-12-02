@@ -17,7 +17,7 @@ with the same name are overwritten.}
 }
 \value{
 A named list of \code{ks_format} and \code{ks_invalue} objects that
-  were successfully imported. Returned invisibly.
+were successfully imported. Returned invisibly.
 }
 \description{
 Reads a CSV file produced by 'SAS' \code{PROC FORMAT} with
@@ -32,19 +32,19 @@ columns: \code{FMTNAME}, \code{START}, \code{END}, \code{LABEL},
 
 \strong{Supported SAS format types:}
 \describe{
-  \item{\code{N}}{Numeric VALUE format \eqn{\to} \code{ks_format} with
-    \code{type = "numeric"}}
-  \item{\code{C}}{Character VALUE format \eqn{\to} \code{ks_format} with
-    \code{type = "character"}}
-  \item{\code{I}}{Numeric INVALUE (informat) \eqn{\to} \code{ks_invalue}
-    with \code{target_type = "numeric"}}
-  \item{\code{J}}{Character INVALUE (informat) \eqn{\to} \code{ks_invalue}
-    with \code{target_type = "character"}}
+\item{\code{N}}{Numeric VALUE format \eqn{\to} \code{ks_format} with
+\code{type = "numeric"}}
+\item{\code{C}}{Character VALUE format \eqn{\to} \code{ks_format} with
+\code{type = "character"}}
+\item{\code{I}}{Numeric INVALUE (informat) \eqn{\to} \code{ks_invalue}
+with \code{target_type = "numeric"}}
+\item{\code{J}}{Character INVALUE (informat) \eqn{\to} \code{ks_invalue}
+with \code{target_type = "character"}}
 }
 
 \strong{Incompatible types (logged with a warning):}
 \describe{
-  \item{\code{P}}{PICTURE formats \eqn{-} no equivalent in ksformat}
+\item{\code{P}}{PICTURE formats \eqn{-} no equivalent in ksformat}
 }
 
 Rows with SAS special missing values (\code{.A}\eqn{-}\code{.Z},

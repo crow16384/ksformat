@@ -27,5 +27,5 @@ fclear()
 }
 \seealso{
 \code{\link{flist}} for a programmatic alternative that returns
-  a character vector of registered names.
+a character vector of registered names.
 }

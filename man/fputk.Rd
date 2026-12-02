@@ -8,33 +8,33 @@ fputk(..., format, sep = "|", keep_na = FALSE, na_as_string = FALSE)
 }
 \arguments{
 \item{...}{Vectors to paste together into a composite key.
-All vectors are recycled to a common length by [paste()].}
+All vectors are recycled to a common length by \code{\link[=paste]{paste()}}.}
 
-\item{format}{A [ks_format] object or a registered format name (character
+\item{format}{A \link{ks_format} object or a registered format name (character
 string).}
 
 \item{sep}{Separator inserted between the pasted components
-(default `"|"`).}
+(default \code{"|"}).}
 
-\item{keep_na}{If `TRUE`, `NA` inputs remain `NA` in the output instead
-of being mapped via `.missing`. Passed through to [fput()].}
+\item{keep_na}{If \code{TRUE}, \code{NA} inputs remain \code{NA} in the output instead
+of being mapped via \code{.missing}. Passed through to \code{\link[=fput]{fput()}}.}
 
-\item{na_as_string}{If `FALSE` (default), an `NA` in any component
-propagates to the composite key (restored to `NA_character_` after
-the [paste()] step) so that [fput()] can apply `.missing` handling.
-If `TRUE`, the literal string `"NA"` produced by [paste()] is kept,
+\item{na_as_string}{If \code{FALSE} (default), an \code{NA} in any component
+propagates to the composite key (restored to \code{NA_character_} after
+the \code{\link[=paste]{paste()}} step) so that \code{\link[=fput]{fput()}} can apply \code{.missing} handling.
+If \code{TRUE}, the literal string \code{"NA"} produced by \code{\link[=paste]{paste()}} is kept,
 which is useful when the format was built with composite keys via
-`fmap(paste(..., sep = "|"), values)` — because [paste()] converts
-`NA` to `"NA"` on both sides, the round-trip lookup then matches.}
+\code{fmap(paste(..., sep = "|"), values)} — because \code{\link[=paste]{paste()}} converts
+\code{NA} to \code{"NA"} on both sides, the round-trip lookup then matches.}
 }
 \value{
 A character vector of formatted labels, the same length as the
-  (recycled) input vectors.
+(recycled) input vectors.
 }
 \description{
-Convenience wrapper around [fput()] that pastes multiple vectors together
+Convenience wrapper around \code{\link[=fput]{fput()}} that pastes multiple vectors together
 into a composite key before lookup. Useful when a format is keyed on the
-combination of several columns (e.g., `USUBJID|VISITNUM`).
+combination of several columns (e.g., \code{USUBJID|VISITNUM}).
 }
 \examples{
 # Build a lookup keyed on two columns
@@ -72,5 +72,5 @@ fclear()
 
 }
 \seealso{
-[fput()], [fputn()], [fputc()], [finputk()]
+\code{\link[=fput]{fput()}}, \code{\link[=fputn]{fputn()}}, \code{\link[=fputc]{fputc()}}, \code{\link[=finputk]{finputk()}}
 }

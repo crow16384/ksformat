@@ -16,8 +16,8 @@ returns the text as a character string.}
 }
 \value{
 If \code{file} is \code{NULL}, returns a character string with the
-  'SAS'-like text. If \code{file} is specified, writes to the file and returns
-  the path invisibly.
+'SAS'-like text. If \code{file} is specified, writes to the file and returns
+the path invisibly.
 }
 \description{
 Converts \code{ks_format} and/or \code{ks_invalue} objects to

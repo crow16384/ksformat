@@ -28,7 +28,7 @@ each bound is inclusive. Defaults match
 }
 \value{
 A \code{ks_fmap} object (named character vector) suitable for
-  passing to \code{fnew()}.
+passing to \code{fnew()}.
 }
 \description{
 Construct a \code{ks_fmap}-classed named character vector whose names

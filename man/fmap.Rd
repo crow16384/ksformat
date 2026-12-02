@@ -14,8 +14,8 @@ POSIXct, logical, etc.).}
 }
 \value{
 A named vector (or list, for non-atomic values) with class
-  \code{c("ks_fmap", <original class>)}. Names are \code{keys}, values are
-  \code{values}.
+\code{c("ks_fmap", <original class>)}. Names are \code{keys}, values are
+\code{values}.
 }
 \description{
 Convenience helper for building data-driven formats with \code{\link{fnew}}.

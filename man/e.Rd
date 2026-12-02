@@ -11,7 +11,7 @@ e(expr)
 }
 \value{
 The same character string with an \code{"eval"} attribute set to
-  \code{TRUE}.
+\code{TRUE}.
 }
 \description{
 Marks a format label string so it will be evaluated as an R expression

@@ -15,8 +15,8 @@ registered in the global library.}
 }
 \value{
 A \code{data.frame} with one row per element of \code{x} and
-  columns \code{low}, \code{high}, \code{inc_low}, \code{inc_high}.
-  Rows where the input does not match any range label contain \code{NA}.
+columns \code{low}, \code{high}, \code{inc_low}, \code{inc_high}.
+Rows where the input does not match any range label contain \code{NA}.
 }
 \description{
 Given a vector of values that match the \emph{labels} of a range-based

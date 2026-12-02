@@ -32,7 +32,7 @@ conversion should use a regular VALUE format (\code{\link{fnew}}) instead.}
 }
 \value{
 An object of class \code{"ks_invalue"} containing the invalue definition.
-  The object is also stored in the format library if \code{name} is given.
+The object is also stored in the format library if \code{name} is given.
 }
 \description{
 Creates an invalue format that converts formatted labels back to values.

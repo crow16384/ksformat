@@ -19,7 +19,7 @@ in the global format library.}
 }
 \value{
 A list of character vectors. Each element contains all matching labels
-  for the corresponding input value.
+for the corresponding input value.
 }
 \description{
 For multilabel formats, returns all matching labels for each input value.

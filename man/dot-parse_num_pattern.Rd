@@ -8,6 +8,6 @@
 }
 \description{
 Supports one printf-style numeric specifier with optional literal
-prefix/suffix, for example ",%.2f", "$%,.2f", or "%.1f%%".
+prefix/suffix, for example ",\%.2f", "$\%,.2f", or "\%.1f\%\%".
 }
 \keyword{internal}

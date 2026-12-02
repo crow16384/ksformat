@@ -19,34 +19,34 @@ fnew(
 }
 \arguments{
 \item{...}{Named arguments defining value-label mappings, or one or more
-  named vectors/lists using the R convention \code{c(Label = "Code")}.
-  Can be:
-  \itemize{
-    \item Discrete values: \code{"M" = "Male", "F" = "Female"}
-    \item Named vector: \code{c(Male = "M", Female = "F")}
-    \item Named list: \code{list(Male = "M", Female = "F")}
-    \item Numeric pattern string: one unnamed \code{\%f}-style pattern
-      such as \code{"\%,.2f"}, \code{"$\%,.2f"}, or
-      \code{"\%.1f\%\%"} (for \code{type = "numeric"})
-    \item \code{\link{fmap}} vector: \code{fmap(keys, values)} for
-      data-driven formats (no reversal)
-    \item Special values: \code{.missing = "Missing"}, \code{.other = "Other"}
-  }
-  Named vectors use the R idiom where names are labels and values are codes,
-  which is the reverse of the \code{...} argument convention.
+named vectors/lists using the R convention \code{c(Label = "Code")}.
+Can be:
+\itemize{
+\item Discrete values: \code{"M" = "Male", "F" = "Female"}
+\item Named vector: \code{c(Male = "M", Female = "F")}
+\item Named list: \code{list(Male = "M", Female = "F")}
+\item Numeric pattern string: one unnamed \code{\%f}-style pattern
+such as \code{"\%,.2f"}, \code{"$\%,.2f"}, or
+\code{"\%.1f\%\%"} (for \code{type = "numeric"})
+\item \code{\link{fmap}} vector: \code{fmap(keys, values)} for
+data-driven formats (no reversal)
+\item Special values: \code{.missing = "Missing"}, \code{.other = "Other"}
+}
+Named vectors use the R idiom where names are labels and values are codes,
+which is the reverse of the \code{...} argument convention.
 
-  \strong{Named-vector reversal:} For character and numeric formats, named
-  vectors are automatically reversed so that \code{c(Male = "M")} becomes
-  the mapping \code{"M" -> "Male"} (following the \code{factor()} convention).
-  For value types (\code{"Date"}, \code{"POSIXct"}, \code{"logical"}), no
-  reversal occurs — the named vector is used as-is with names as input keys
-  and values as output objects, because non-character objects cannot serve
-  as vector names.
+\strong{Named-vector reversal:} For character and numeric formats, named
+vectors are automatically reversed so that \code{c(Male = "M")} becomes
+the mapping \code{"M" -> "Male"} (following the \code{factor()} convention).
+For value types (\code{"Date"}, \code{"POSIXct"}, \code{"logical"}), no
+reversal occurs — the named vector is used as-is with names as input keys
+and values as output objects, because non-character objects cannot serve
+as vector names.
 
-  \strong{Data-driven formats:} For formats built programmatically from
-  data, wrap your data in \code{\link{fmap}(keys, values)} to suppress
-  automatic reversal for all types. See
-  \code{vignette("usage_examples")} Example 21 for a detailed walkthrough.}
+\strong{Data-driven formats:} For formats built programmatically from
+data, wrap your data in \code{\link{fmap}(keys, values)} to suppress
+automatic reversal for all types. See
+\code{vignette("usage_examples")} Example 21 for a detailed walkthrough.}
 
 \item{name}{Character. Optional name for the format. If provided, the format
 is automatically registered in the global format library.}
@@ -92,7 +92,7 @@ otherwise returns it invisibly. Default \code{FALSE}.}
 }
 \value{
 An object of class \code{"ks_format"} containing the format definition.
-  The object is also stored in the format library if \code{name} is given.
+The object is also stored in the format library if \code{name} is given.
 }
 \description{
 Creates a format object that maps values to labels, similar to 'SAS' PROC FORMAT.
@@ -103,8 +103,8 @@ is provided.
 \details{
 Special directives:
 \itemize{
-  \item \code{.missing}: Label for NA, NULL, NaN values
-  \item \code{.other}: Label for values not matching any rule
+\item \code{.missing}: Label for NA, NULL, NaN values
+\item \code{.other}: Label for values not matching any rule
 }
 
 \strong{Named-vector direction (reverse convention):}
@@ -114,14 +114,14 @@ When a named vector or list is passed as an unnamed argument (e.g.,
 depends on the output \code{type}:
 
 \itemize{
-  \item For \strong{character / numeric} types, names are \emph{labels} and
-    values are \emph{codes}. The pairs are reversed internally so that the
-    format maps \code{code -> label}. This follows the standard R idiom used
-    by \code{factor()}, where \code{c(Label = "Code")}.
-  \item For \strong{value types} (\code{Date}, \code{POSIXct},
-    \code{logical}), names are \emph{input keys} and values are the native R
-    objects returned by the format. No reversal is applied, because
-    non-character objects cannot be used as vector names.
+\item For \strong{character / numeric} types, names are \emph{labels} and
+values are \emph{codes}. The pairs are reversed internally so that the
+format maps \code{code -> label}. This follows the standard R idiom used
+by \code{factor()}, where \code{c(Label = "Code")}.
+\item For \strong{value types} (\code{Date}, \code{POSIXct},
+\code{logical}), names are \emph{input keys} and values are the native R
+objects returned by the format. No reversal is applied, because
+non-character objects cannot be used as vector names.
 }
 
 This means the \emph{same data} may need to be arranged differently
